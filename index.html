@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MacSpace — Find and safely clear Mac storage</title>
+  <meta name="description" content="MacSpace is a native macOS storage analyzer for developers. See what fills System Data, clear Xcode caches and old simulators safely, and put anything back from the Trash.">
+  <link rel="icon" href="images/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="images/icon.png" alt="">MacSpace</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <img class="icon" src="images/icon.png" alt="MacSpace app icon">
+    <h1>Find out what's filling your Mac.<br>Clear it safely.</h1>
+    <p class="lead">MacSpace is a native macOS storage analyzer built for developers. It shows what's inside "System Data", measures Xcode, simulator and package-manager caches, and moves what you choose to the Trash, so you can put it back.</p>
+    <div class="buttons">
+      <a class="btn primary" href="#pricing">Buy MacSpace</a>
+      <a class="btn secondary" aria-disabled="true">Download (coming soon)</a>
+    </div>
+    <p class="note">Requires macOS 14 Sonoma or later · Notarized by Apple</p>
+    <img class="shot" src="images/dashboard-results.jpg" width="1680" height="1020" alt="MacSpace dashboard showing disk usage, reclaimable space and home-folder breakdown">
+  </div>
+
+  <section class="soft">
+    <div class="wrap">
+      <h2>Private by design</h2>
+      <p class="sub">MacSpace runs entirely on your Mac.</p>
+      <div class="grid">
+        <div class="card"><h3>No network use</h3><p>The app makes no internet connections. Your file names and folder sizes never leave your Mac.</p></div>
+        <div class="card"><h3>No account</h3><p>No sign-up, no tracking and no analytics.</p></div>
+        <div class="card"><h3>No admin rights</h3><p>MacSpace never asks for your password and only works inside your home folder.</p></div>
+        <div class="card"><h3>Trash, not delete</h3><p>Cleanup moves items to the Trash. Space is freed when you empty it, and Put Back restores anything before then.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2>Built for developers' disks</h2>
+      <p class="sub">Xcode, simulators, Gradle, npm and Homebrew can quietly use tens of gigabytes. MacSpace measures them and explains each one before you remove anything.</p>
+
+      <div class="feature">
+        <div class="text">
+          <h3>See what's really there</h3>
+          <p>A dashboard of your disk, a breakdown of your home folder, and an explorer for the locations that usually end up as "System Data". Every size shows how it was measured, and folders macOS won't let the app read are marked instead of hidden.</p>
+        </div>
+        <img src="images/developer.jpg" width="1680" height="1020" alt="Developer Tools screen listing Xcode, Gradle and package-manager storage" loading="lazy">
+      </div>
+
+      <div class="feature">
+        <div class="text">
+          <h3>Review every item before it moves</h3>
+          <p>Nothing is preselected. Each location has a safety level: Safe to remove, Re-downloads, Review first or Inspect only. The review sheet shows the exact path, size and what happens if you remove it. Everything is checked again just before it moves, and items in use by Xcode or other tools are skipped.</p>
+        </div>
+        <img src="images/cleanup-review.jpg" width="1680" height="1020" alt="Review Cleanup sheet listing Xcode DerivedData, iOS Device Support and Homebrew downloads with their safety levels" loading="lazy">
+      </div>
+
+      <div class="feature">
+        <div class="text">
+          <h3>Clean up old simulators</h3>
+          <p>See every iOS, watchOS and other simulator with its runtime, size and last-used date. Delete unavailable devices or pick individual ones. Running simulators, recently used ones, and devices in use by an active build are protected.</p>
+        </div>
+        <img src="images/simulators.jpg" width="1680" height="1020" alt="Simulators screen listing unavailable and usable simulator devices with sizes" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="soft">
+    <div class="wrap">
+      <h2>Try it free. Pay once to clean up.</h2>
+      <p class="sub">Scan and explore your disk for free. Buy a licence when you want MacSpace to clear space for you. No subscription.</p>
+      <div class="plans">
+        <div class="plan">
+          <h3>Free</h3>
+          <div class="price">$0</div>
+          <ul>
+            <li>Dashboard and home-folder scan</li>
+            <li>System Data explorer</li>
+            <li>Developer storage analysis</li>
+            <li>Simulator inventory</li>
+            <li>Select and review a cleanup</li>
+          </ul>
+        </div>
+        <div class="plan pro">
+          <h3>MacSpace Pro</h3>
+          <div class="price">$14.99 <small>one-time</small></div>
+          <ul>
+            <li>Everything in Free</li>
+            <li>Move reviewed items to the Trash, with Put Back</li>
+            <li>Delete simulators</li>
+            <li>Storage history and growth over time</li>
+            <li>Low-space notifications</li>
+            <li>All 1.x updates included</li>
+          </ul>
+          <div class="buttons" style="justify-content:flex-start;margin-top:22px">
+            <a class="btn primary" aria-disabled="true">Buy (coming soon)</a>
+          </div>
+          <p class="note">Prices in US dollars; local taxes are added at checkout. 14-day refund, see the <a href="refund.html">refund policy</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap narrow">
+      <h2>Questions</h2>
+      <dl class="faq">
+        <dt>Is it safe?</dt>
+        <dd>MacSpace only moves items to the Trash, never deletes them, and only within your home folder. Locations that may hold irreplaceable data, such as Xcode Archives, are never preselected. Some, like Docker's disk image, can never be removed by MacSpace; it shows the tool's own cleanup command instead. Deleting a simulator is permanent, so it has its own separate review step.</dd>
+        <dt>Why don't the numbers match System Settings › Storage?</dt>
+        <dd>macOS uses private categories for that screen. MacSpace measures folders directly, the same way <code>du</code> does, and explains how each figure was obtained.</dd>
+        <dt>Does it need Full Disk Access?</dt>
+        <dd>No. Without it, MacSpace still works and marks the folders macOS won't let it read. Granting it lets those folders be measured too.</dd>
+        <dt>How does the licence work?</dt>
+        <dd>After purchase you get a licence key by email. Enter it in MacSpace's Settings and the app checks it on your Mac, without going online.</dd>
+        <dt>Where is the payment handled?</dt>
+        <dd>Orders are processed by our online reseller, Lemon Squeezy, which is the merchant of record. It handles payment, invoices and sales tax or VAT.</dd>
+        <dt>How do I get help?</dt>
+        <dd>Email <a href="mailto:contact@example.com">contact@example.com</a>.</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 MacSpace</span>
+    <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="refund.html">Refunds</a> · <a href="mailto:contact@example.com">Contact</a></span>
+  </div>
+</footer>
+</body>
+</html>
