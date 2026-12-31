@@ -21,19 +21,26 @@
 </header>
 
 <main>
-  <div class="wrap hero">
+  <div class="band"><div class="wrap hero">
     <img class="icon" src="images/icon.png" alt="Diskden app icon">
     <h1>Find out what's filling your Mac.<br>Clear it safely.</h1>
     <p class="lead">Diskden is a native macOS storage analyzer built for developers. It shows what's inside "System Data", measures Xcode, simulator and package-manager caches, and moves what you choose to the Trash, so you can put it back.</p>
     <div class="buttons">
-      <a class="btn primary" href="#pricing">Buy Diskden</a>
-      <a class="btn secondary" href="https://github.com/Shahrukhpatel007/diskden/releases/latest/download/Diskden.dmg">Download for free</a>
+      <a class="btn primary" href="https://github.com/Shahrukhpatel007/diskden/releases/latest/download/Diskden.dmg">Download for free</a>
+      <a class="btn secondary" href="#pricing">See Pro, $14.99 once</a>
     </div>
     <p class="note">Requires macOS 14 Sonoma or later · Notarized by Apple</p>
-    <img class="shot" src="images/dashboard-results.jpg" width="1080" height="740" alt="Diskden dashboard showing disk usage, reclaimable space and home-folder breakdown">
+  </div></div>
+  <div class="wrap overlap">
+    <img class="shot" src="images/dashboard-results.jpg" width="1080" height="740" alt="Diskden dashboard: 61.2 GB can be cleared, with tiles for Xcode, Android, AI tools and other places">
+    <ul class="finds" aria-label="What Diskden finds">
+      <li style="--c:#0a84ff">Xcode</li><li style="--c:#bf5af2">Simulators</li><li style="--c:#30b0c7">Android and Gradle</li>
+      <li style="--c:#34c759">npm, pnpm, Yarn</li><li style="--c:#5e5ce6">Homebrew</li><li style="--c:#ff9500">Swift packages</li>
+      <li style="--c:#7d7aff">AI tools</li><li style="--c:#00c7be">Old project folders</li>
+    </ul>
   </div>
 
-  <section class="soft">
+  <section class="soft" style="margin-top:64px">
     <div class="wrap">
       <h2>Private by design</h2>
       <p class="sub">Diskden runs entirely on your Mac.</p>
@@ -54,9 +61,9 @@
       <div class="feature">
         <div class="text">
           <h3>See what's really there</h3>
-          <p>A dashboard of your disk, a breakdown of your home folder, and an explorer for the locations that usually end up as "System Data". Every size shows how it was measured, and folders macOS won't let the app read are marked instead of hidden.</p>
+          <p>One number for what you can clear, tiles for where it is, a breakdown of your home folder, and an explorer for the locations that usually end up as "System Data". Every size shows how it was measured, and folders macOS won't let the app read are marked instead of hidden.</p>
         </div>
-        <img src="images/developer.jpg" width="780" height="572" alt="Developer Tools screen listing Xcode, Gradle and package-manager storage" loading="lazy">
+        <img src="images/explore.jpg" width="1080" height="740" alt="Explore screen showing measured System Data places and what grew since the last scan" loading="lazy">
       </div>
 
       <div class="feature">
